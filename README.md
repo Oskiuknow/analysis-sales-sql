@@ -29,7 +29,6 @@ sql-sales-analysis/
 │
 ├── data/
 ├── queries/
-├── screenshots/
 └── README.md
 
 ## Key Insights
